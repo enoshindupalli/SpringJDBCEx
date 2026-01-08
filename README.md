@@ -8,8 +8,8 @@ Basic database operations
 Maven-based project structure
 
 Technologies Used
-Java
-Spring Boot
+->Java
+->Spring Boot
 Spring JDBC
 Maven
 Relational Database (MySQL / H2)
